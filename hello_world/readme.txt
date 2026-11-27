@@ -1,0 +1,1 @@
+The green antenna board is the transmitter, and the yellow antenna is the receiver.
