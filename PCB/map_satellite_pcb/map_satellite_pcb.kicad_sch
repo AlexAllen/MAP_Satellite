@@ -2602,6 +2602,118 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "rockety_extras:Power_in"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Power_in_0_1"
+				(rectangle
+					(start -3.81 -1.27)
+					(end 3.81 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Power_in_1_1"
+				(pin power_in line
+					(at -2.54 -6.35 90)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -6.35 90)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "rockety_extras:RFM95W_Breakout"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3785,16 +3897,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 63.5) (xy 242.57 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8832ab3-bc88-40e0-9c49-0e3feb5aee2f")
-	)
-	(wire
-		(pts
 			(xy 95.25 162.56) (xy 82.55 162.56)
 		)
 		(stroke
@@ -4013,6 +4115,16 @@
 		)
 		(uuid "0a42b109-d196-4883-9782-74d095b93f77")
 	)
+	(label "VIN"
+		(at 252.73 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b63a7b4-39b4-40fd-8375-1bce48cf722b")
+	)
 	(label "MOSI"
 		(at 234.95 71.12 0)
 		(effects
@@ -4203,6 +4315,16 @@
 		)
 		(uuid "b8f054d2-c04f-44af-a47e-2f0f6ccf8b09")
 	)
+	(label "VIN"
+		(at 172.72 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5a1db34-6f2a-48ad-bfbd-f2756e93767a")
+	)
 	(label "SDA"
 		(at 271.78 68.58 0)
 		(effects
@@ -4212,16 +4334,6 @@
 			(justify left bottom)
 		)
 		(uuid "d7b958bf-68ee-408a-9244-f9db9ef0831d")
-	)
-	(label "BMP_CS"
-		(at 234.95 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d88fb69e-b5c3-4fb8-8db7-0bd38eee9d9a")
 	)
 	(label "MISO"
 		(at 234.95 73.66 0)
@@ -5373,6 +5485,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 177.8 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a7bcb08-ce9e-404c-baaf-655b3083e960")
+		(property "Reference" "#PWR03"
+			(at 177.8 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 177.8 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 177.8 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47f48885-0a71-4bbd-80e6-ff876c61368a")
+		)
+		(instances
+			(project "map_satellite_pcb"
+				(path "/961e52ee-4228-49ae-9cab-e99e8b7ba092"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 213.36 50.8 90)
 		(unit 1)
@@ -5796,6 +5986,87 @@
 			(project "map_satellite_pcb"
 				(path "/961e52ee-4228-49ae-9cab-e99e8b7ba092"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "rockety_extras:Power_in")
+		(at 175.26 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "491c2847-b98e-4b9c-813c-2a281606f269")
+		(property "Reference" "U4"
+			(at 180.34 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 175.26 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "missing footprints:power_in"
+			(at 175.26 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f648d01d-8667-4da9-9ecb-72253c7a271b")
+		)
+		(pin "2"
+			(uuid "eb416f72-95b0-4be8-8f8f-c3ea4438ee11")
+		)
+		(instances
+			(project "map_satellite_pcb"
+				(path "/961e52ee-4228-49ae-9cab-e99e8b7ba092"
+					(reference "U4")
 					(unit 1)
 				)
 			)
